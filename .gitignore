@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files
+facts.json
+memory.json
+chunks_of_dad.json
+rich-dad-poor-dad.json
+
+# PDF files
+*.pdf
