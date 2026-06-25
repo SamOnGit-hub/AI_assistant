@@ -1,0 +1,6 @@
+## Requirements.txt
+- openai
+- tavily-python
+- python-dotenv
+- numpy
+- pypdf
